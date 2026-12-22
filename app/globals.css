@@ -17,3 +17,12 @@ code,input[name=code]{font-family:Consolas,ui-monospace,monospace;font-variant-n
 ul{list-style:none;padding:0}li{text-indent:-.45em;padding-left:.45em;margin:6px 0}
 #msg{font-weight:800}#view{animation:in .25s cubic-bezier(.2,0,0,1)}@keyframes in{from{opacity:0}}
 @media(prefers-reduced-motion:reduce){#view{animation:none}}
+
+main{max-width:720px}main:has(.dash){max-width:960px}
+.brand{font-weight:800;font-size:22px;color:var(--ink);background:none;border:0;box-shadow:none;padding:0}
+.hero h1{font-size:clamp(32px,8vw,56px);letter-spacing:-.02em;text-wrap:balance;margin:36px 0 16px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 40px}.actions a.primary{background:var(--go);color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin:16px 0}
+.card{background:var(--card);border-radius:16px;padding:20px;box-shadow:0 8px 24px var(--sh)}
+.card h3{margin:0 0 8px}.num{display:block;font-size:40px;font-weight:800;font-variant-numeric:tabular-nums}
+.bar{margin:4px 0 12px}

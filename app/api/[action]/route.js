@@ -37,7 +37,7 @@ export async function POST(req,{params}){
  if(action==="admin"){
   if(!allowed(d.password,"ADMIN_PASSWORD"))return reply("Wrong password.",401);
   if(d.approve)await s.from("products").update({live:true}).eq("id",+d.approve);
-  const {data,error}=await s.from("products").select("id,name,live,claims(redeemed_at,answers)").order("id");
+  const {data,error}=await s.from("products").select("id,name,price,stock,live,claims(redeemed_at,answers)").order("id");
   return error?reply("Database error",500):reply("Loaded.",200,{products:data});
  }
  return reply("Not found",404);
